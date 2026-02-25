@@ -1,0 +1,30 @@
+# .NET Build outputs
+bin/
+obj/
+*.user
+*.suo
+
+# Node.js
+node_modules/
+
+# Frontend build
+FrontEnd/booking-frontend/dist/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables (if you add any)
+.env.local
+
+# Test coverage
+coverage/
+TestResults/
